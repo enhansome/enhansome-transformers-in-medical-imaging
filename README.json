@@ -134,7 +134,7 @@
             "open_issues": 38,
             "owner": "Rubics-Xuan",
             "repo": "TransBTS",
-            "stars": 453,
+            "stars": 454,
             "topics": [
               "medical-image-segmentation",
               "pytorch",
@@ -268,7 +268,7 @@
             "open_issues": 38,
             "owner": "Rubics-Xuan",
             "repo": "TransBTS",
-            "stars": 453,
+            "stars": 454,
             "topics": [
               "medical-image-segmentation",
               "pytorch",
@@ -578,7 +578,7 @@
             "open_issues": 36,
             "owner": "HiLab-git",
             "repo": "SSL4MIS",
-            "stars": 2707,
+            "stars": 2708,
             "topics": [
               "semi-supervised-learning"
             ]
@@ -647,7 +647,7 @@
             "open_issues": 38,
             "owner": "Rubics-Xuan",
             "repo": "TransBTS",
-            "stars": 453,
+            "stars": 454,
             "topics": [
               "medical-image-segmentation",
               "pytorch",
@@ -1008,7 +1008,7 @@
             "open_issues": 38,
             "owner": "Rubics-Xuan",
             "repo": "TransBTS",
-            "stars": 453,
+            "stars": 454,
             "topics": [
               "medical-image-segmentation",
               "pytorch",
@@ -1679,7 +1679,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T18:38:46.727Z",
+    "last_updated": "2026-11-22T18:58:52.245Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources on applications of Transformers in Medical Imaging.",
