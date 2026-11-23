@@ -289,7 +289,7 @@
             "id": 382989615,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2025-10-29T00:50:45Z",
+            "last_commit": "2026-11-23T07:27:45Z",
             "open_issues": 3,
             "owner": "apple1986",
             "repo": "LeViT-UNet",
@@ -578,7 +578,7 @@
             "open_issues": 36,
             "owner": "HiLab-git",
             "repo": "SSL4MIS",
-            "stars": 2708,
+            "stars": 2709,
             "topics": [
               "semi-supervised-learning"
             ]
@@ -1181,7 +1181,7 @@
             "open_issues": 7,
             "owner": "junyuchen245",
             "repo": "TransMorph_Transformer_for_Medical_Image_Registration",
-            "stars": 641,
+            "stars": 642,
             "topics": [
               "bayesian-deep-learning",
               "deep-learning",
@@ -1679,7 +1679,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T18:58:52.245Z",
+    "last_updated": "2026-11-23T23:19:05.526Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources on applications of Transformers in Medical Imaging.",
@@ -1691,7 +1691,7 @@
       "open_issues": 3,
       "owner": "fahadshamshad",
       "repo": "awesome-transformers-in-medical-imaging",
-      "stars": 1298,
+      "stars": 1299,
       "topics": [
         "awesome-list",
         "brain-tumor-segmentation",
