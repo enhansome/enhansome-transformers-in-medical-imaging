@@ -47,7 +47,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-02-25T04:44:14Z",
-            "open_issues": 138,
+            "open_issues": 139,
             "owner": "Beckschen",
             "repo": "TransUNet",
             "stars": 3251,
@@ -356,7 +356,7 @@
             "open_issues": 0,
             "owner": "McGregorWwww",
             "repo": "UCTransNet",
-            "stars": 437,
+            "stars": 438,
             "topics": [
               "deep-learning",
               "pytorch",
@@ -1393,7 +1393,7 @@
       "title": "Detection"
     },
     {
-      "description": "Reinforced Transformer for Medical Image Captioning. [10th Oct., 2019].[MLMI, 2019] Yuxuan Xiong, Bo Du, Pingkun Yan. [PDF]\nHierarchical X-Ray Report Generation via Pathology tags and Multi Head Attention. [30th Nov., 2020].[EMNLP, 2020] Preethi Srinivasan, Daksh Thapar, Arnav Bhavsar, Aditya Nigam. [PDF]\nConfidence-Guided Radiology Report Generation. [21st June, 2021].[⚡MICCAI, 2021] Yixin Wang, Zihao Lin, Jiang Tian, Zhongchao Shi, Yang Zhang, Jianping Fan, Zhiqiang He. [PDF]\nExploring and Distilling Posterior and Prior Knowledge for Radiology Report Generation. [13th June, 2021].[⚡CVPR, 2021] Fenglin Liu, Xian Wu, Shen Ge, Wei Fan, Yuexian Zou. [PDF]\nSurgical Instruction Generation with Transformers. [14th July, 2021].[⚡MICCAI, 2021] Jinglu Zhang, Yinyu Nie, Jian Chang, Jian Jun Zhang. [PDF]\nAlignTransformer: Hierarchical Alignment of Visual Regions and Disease Tags for Medical Report Generation. [1st Sep., 2021].[⚡MICCAI, 2021] Di You, Fenglin Liu, Shen Ge, Xiaoxia Xie, Jing Zhang, Xian Wu. [PDF]\nAutomatic Generation of Chest X-ray Reports Using a Transformer-based Deep Learning Model. [20th Oct., 2021].[ICDS, 2021] Ayoub Benali Amjoud; Mustapha Amrouch. [PDF]\nAuto-Encoding Knowledge Graph for Unsupervised Medical Report Generation. [8th Nov., 2021].[⚡NeurIPS, 2021] Fenglin Liu, Chenyu You, Xian Wu, Shen Ge, Sheng Wang, Xu Sun. [PDF]\nUnderstanding Transfer Learning for Chest Radiograph Clinical Report Generation with Modified Transformer Architectures. [5th May, 2022]. Edward Vendrow, Ethan Schonfeld. [PDF]",
+      "description": "Reinforced Transformer for Medical Image Captioning. [10th Oct., 2019].[MLMI, 2019] Yuxuan Xiong, Bo Du, Pingkun Yan. [PDF]\nHierarchical X-Ray Report Generation via Pathology tags and Multi Head Attention. [30th Nov., 2020].[EMNLP, 2020] Preethi Srinivasan, Daksh Thapar, Arnav Bhavsar, Aditya Nigam. [PDF]\nConfidence-Guided Radiology Report Generation. [21st June, 2021].[⚡MICCAI, 2021] Yixin Wang, Zihao Lin, Jiang Tian, Zhongchao Shi, Yang Zhang, Jianping Fan, Zhiqiang He. [PDF]\nExploring and Distilling Posterior and Prior Knowledge for Radiology Report Generation. [13th June, 2021].[⚡CVPR, 2021] Fenglin Liu, Xian Wu, Shen Ge, Wei Fan, Yuexian Zou. [PDF]\nSurgical Instruction Generation with Transformers. [14th July, 2021].[⚡MICCAI, 2021] Jinglu Zhang, Yinyu Nie, Jian Chang, Jian Jun Zhang. [PDF]\nAlignTransformer: Hierarchical Alignment of Visual Regions and Disease Tags for Medical Report Generation. [1st Sep., 2021].[⚡MICCAI, 2021] Di You, Fenglin Liu, Shen Ge, Xiaoxia Xie, Jing Zhang, Xian Wu. [PDF]\nAutomatic Generation of Chest X-ray Reports Using a Transformer-based Deep Learning Model. [20th Oct., 2021].[ICDS, 2021] Ayoub Benali Amjoud; Mustapha Amrouch. [PDF]\nAuto-Encoding Knowledge Graph for Unsupervised Medical Report Generation. [8th Nov., 2021].[⚡NeurIPS, 2021] Fenglin Liu, Chenyu You, Xian Wu, Shen Ge, Sheng Wang, Xu Sun. [PDF]\nUnderstanding Transfer Learning for Chest Radiograph Clinical Report Generation with Modified Transformer Architectures. [5th May, 2022]. Edward Vendrow, Ethan Schonfeld. [PDF]\nS2D-Align: Shallow-to-Deep Auxiliary Learning for Anatomically-Grounded Radiology Report Generation. [14th Nov., 2025].[AAAI, 2026] Jiechao Gao, Chang Liu, Yuangang Li. [PDF]\nAnchoring LLM-based Chest X-ray Report Generation via Diffusion Language Planning. [NeurIPS, 2026] Jiechao Gao, Chang Liu, Yuandong Pan, Ying Liu, Michael Lepech.",
       "items": [
         {
           "node_type": "item",
@@ -1562,12 +1562,36 @@
             "topics": []
           },
           "first_seen": "2026-08-28T21:41:25.701Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Bootstrapping Large Language Models for Radiology Report Generation. [24th Mar., 2024].[AAAI, 2024] Chang Liu, Yuanhe Tian, Weidong Chen, Yan Song, Yongdong Zhang. [PDF",
+          "description": "synlp/R2-LLM",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The official GitHub repository of the AAAI-2024 paper \"Bootstrapping Large Language Models for Radiology Report Generation\".",
+            "homepage": null,
+            "id": 731189955,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2024-04-23T10:34:11Z",
+            "open_issues": 9,
+            "owner": "synlp",
+            "repo": "R2-LLM",
+            "stars": 68,
+            "topics": [
+              "large-language-models",
+              "radiology-report-generation"
+            ]
+          },
+          "first_seen": "2026-11-26T20:52:29.855Z"
         }
       ],
       "title": "Clinical-Report-Generation"
     },
     {
-      "description": "Limitations of Transformers on Clinical Text Classification. [25th Sep., 2021]. Shang Gao, Mohammed Alawad, M Todd Young, John Gounley, Noah Schaefferkoetter, Hong Jun Yoon, Xiao-Cheng Wu, Eric B Durbin, Jennifer Doherty, Antoinette Stroup, Linda Coyle, Georgia Tourassi. [PDF]\nExplainable Transformer-Based Neural Network for the Prediction of Survival Outcomes in Non-Small Cell Lung Cancer (NSCLC). [14th Oct., 2021]. Elly Kipkogei, Gustavo Alonso Arango Argoty, Ioannis Kagiampakis, Arijit Patra, Etai Jacob. [PDF]\n3D Medical Point Transformer: Introducing Convolution to Attention Networks for Medical Point Cloud Analysis. [9th Dec., 2021]. Jianhui Yu, Chaoyi Zhang, Heng Wang, Dingxin Zhang, Yang Song, Tiange Xiang, Dongnan Liu, Weidong Cai. [PDF]\nPre-training and Fine-tuning Transformers for fMRI Prediction Tasks. [10th Dec., 2021]. Itzik Malkiel, Gony Rosenman, Lior Wolf, Talma Hendler. [PDF]\nDoes CLIP Benefit Visual Question Answering in the Medical Domain as Much as it Does in the General Domain?. [27th Dec., 2021]. Sedigheh Eslami, Gerard de Melo, Christoph Meinel. [PDF]\nTransPPG: Two-stream Transformer for Remote Heart Rate Estimate. [26th Jan., 2022]. Jiaqi Kang, Su Yang, Weishan Zhang. [PDF]\nBrain Cancer Survival Prediction on Treatment-na ive MRI using Deep Anchor Attention Learning with Vision Transformer. [3rd Feb., 2022]. Xuan Xu, Prateek Prasanna. [PDF]\nUsing Multi-scale SwinTransformer-HTC with Data augmentation in CoNIC Challenge. [28th Feb., 2022]. Chia-Yen Lee, Hsiang-Chin Chien, Ching-Ping Wang, Hong Yen, Kai-Wen Zhen, Hong-Kun Lin. [PDF]\nCharacterizing Renal Structures with 3D Block Aggregate Transformers. [4th March, 2022]. Xin Yu, Yucheng Tang, Yinchi Zhou, Riqiang Gao, Qi Yang, Ho Hin Lee, Thomas Li, Shunxing Bao, Yuankai Huo, Zhoubing Xu, Thomas A. Lasko, Richard G. Abramson, Bennett A. Landman. [PDF]\nJoint rotational invariance and adversarial training of a dual-stream Transformer yields state of the art Brain-Score for Area V4. [8th March, 2022]. William Berrios, Arturo Deza. [PDF]\nActive Phase-Encode Selection for Slice-Specific Fast MR Scanning Using a Transformer-Based Deep Reinforcement Learning Framework. [11th March, 2022]. Yiming Liu, Yanwei Pang, Ruiqi Jin, Zhenchang Wang. [PDF]\n3D Shuffle-Mixer: An Efficient Context-Aware Vision Learner of Transformer-MLP Paradigm for Dense Prediction in Medical Volume. [14th April, 2022]. [MIDL, 2022] Jianye Pang, Cheng Jiang, Yihao Chen, Jianbo Chang, Ming Feng, Renzhi Wang, Jianhua Yao. [PDF]\nLocal Attention Graph-based Transformer for Multi-target Genetic Alteration Prediction. [13th May, 2022]. Daniel Reisenbüchler, Sophia J. Wagner, Melanie Boxberg, Tingying Peng. [PDF]\nA microstructure estimation Transformer inspired by sparse representation for diffusion MRI. [13th May, 2022]. Tianshu Zheng, Cong Sun, Weihao Zheng, Wen Shi, Haotian Li, Yi Sun, Yi Zhang, Guangbin Wang, Chuyang Ye, Dan Wu. [PDF]\nBabyNet: Residual Transformer Module for Birth Weight Prediction on Fetal Ultrasound Video. [19th May, 2022]. Szymon Płotka, Michal K. Grzeszczyk, Robert Brawura-Biskupski-Samaha, Paweł Gutaj, Michał Lipa, Tomasz Trzciński, Arkadiusz Sitek. [PDF][Github]\nTransformer-based out-of-distribution detection for clinically safe segmentation. [21st May, 2022]. [MIDL, 2022 (Oral)] Mark S Graham, Petru-Daniel Tudosiu, Paul Wright, Walter Hugo Lopez Pinaya, U Jean-Marie, Yee Mah, James Teo, Rolf H Jäger, David Werring, Parashkev Nachev, Sebastien Ourselin, M Jorge Cardoso. [PDF]\nMS-DINO: Efficient Distributed Training of Vision Transformer Foundation Model in Medical Domain through Masked Sampling. [5th Jan.,, 2023]. Sangjoon Park, Ik-Jae Lee, Jun Won Kim, Jong Chul Ye. [PDF]\nCooperation Learning Enhanced Colonic Polyp Segmentation Based on Transformer-CNN Fusion. [17th Jan.,, 2023]. CYuanyuan Wang, Zhaohong Deng, Qiongdan Lou, Shudong Hu, Kup-sze Choi, Shitong Wang. [PDF]\nViT-AE++: Improving Vision Transformer Autoencoder for Self-supervised Medical Image Representations. [18th Jan.,, 2023]. Chinmay Prabhakar, Hongwei Bran Li, Jiancheng Yang, Suprosana Shit, Benedikt Wiestler, Bjoern Menze. [PDF]",
+      "description": "Limitations of Transformers on Clinical Text Classification. [25th Sep., 2021]. Shang Gao, Mohammed Alawad, M Todd Young, John Gounley, Noah Schaefferkoetter, Hong Jun Yoon, Xiao-Cheng Wu, Eric B Durbin, Jennifer Doherty, Antoinette Stroup, Linda Coyle, Georgia Tourassi. [PDF]\nExplainable Transformer-Based Neural Network for the Prediction of Survival Outcomes in Non-Small Cell Lung Cancer (NSCLC). [14th Oct., 2021]. Elly Kipkogei, Gustavo Alonso Arango Argoty, Ioannis Kagiampakis, Arijit Patra, Etai Jacob. [PDF]\n3D Medical Point Transformer: Introducing Convolution to Attention Networks for Medical Point Cloud Analysis. [9th Dec., 2021]. Jianhui Yu, Chaoyi Zhang, Heng Wang, Dingxin Zhang, Yang Song, Tiange Xiang, Dongnan Liu, Weidong Cai. [PDF]\nPre-training and Fine-tuning Transformers for fMRI Prediction Tasks. [10th Dec., 2021]. Itzik Malkiel, Gony Rosenman, Lior Wolf, Talma Hendler. [PDF]\nDoes CLIP Benefit Visual Question Answering in the Medical Domain as Much as it Does in the General Domain?. [27th Dec., 2021]. Sedigheh Eslami, Gerard de Melo, Christoph Meinel. [PDF]\nTransPPG: Two-stream Transformer for Remote Heart Rate Estimate. [26th Jan., 2022]. Jiaqi Kang, Su Yang, Weishan Zhang. [PDF]\nBrain Cancer Survival Prediction on Treatment-na ive MRI using Deep Anchor Attention Learning with Vision Transformer. [3rd Feb., 2022]. Xuan Xu, Prateek Prasanna. [PDF]\nUsing Multi-scale SwinTransformer-HTC with Data augmentation in CoNIC Challenge. [28th Feb., 2022]. Chia-Yen Lee, Hsiang-Chin Chien, Ching-Ping Wang, Hong Yen, Kai-Wen Zhen, Hong-Kun Lin. [PDF]\nCharacterizing Renal Structures with 3D Block Aggregate Transformers. [4th March, 2022]. Xin Yu, Yucheng Tang, Yinchi Zhou, Riqiang Gao, Qi Yang, Ho Hin Lee, Thomas Li, Shunxing Bao, Yuankai Huo, Zhoubing Xu, Thomas A. Lasko, Richard G. Abramson, Bennett A. Landman. [PDF]\nJoint rotational invariance and adversarial training of a dual-stream Transformer yields state of the art Brain-Score for Area V4. [8th March, 2022]. William Berrios, Arturo Deza. [PDF]\nActive Phase-Encode Selection for Slice-Specific Fast MR Scanning Using a Transformer-Based Deep Reinforcement Learning Framework. [11th March, 2022]. Yiming Liu, Yanwei Pang, Ruiqi Jin, Zhenchang Wang. [PDF]\n3D Shuffle-Mixer: An Efficient Context-Aware Vision Learner of Transformer-MLP Paradigm for Dense Prediction in Medical Volume. [14th April, 2022]. [MIDL, 2022] Jianye Pang, Cheng Jiang, Yihao Chen, Jianbo Chang, Ming Feng, Renzhi Wang, Jianhua Yao. [PDF]\nLocal Attention Graph-based Transformer for Multi-target Genetic Alteration Prediction. [13th May, 2022]. Daniel Reisenbüchler, Sophia J. Wagner, Melanie Boxberg, Tingying Peng. [PDF]\nA microstructure estimation Transformer inspired by sparse representation for diffusion MRI. [13th May, 2022]. Tianshu Zheng, Cong Sun, Weihao Zheng, Wen Shi, Haotian Li, Yi Sun, Yi Zhang, Guangbin Wang, Chuyang Ye, Dan Wu. [PDF]\nBabyNet: Residual Transformer Module for Birth Weight Prediction on Fetal Ultrasound Video. [19th May, 2022]. Szymon Płotka, Michal K. Grzeszczyk, Robert Brawura-Biskupski-Samaha, Paweł Gutaj, Michał Lipa, Tomasz Trzciński, Arkadiusz Sitek. [PDF][Github]\nTransformer-based out-of-distribution detection for clinically safe segmentation. [21st May, 2022]. [MIDL, 2022 (Oral)] Mark S Graham, Petru-Daniel Tudosiu, Paul Wright, Walter Hugo Lopez Pinaya, U Jean-Marie, Yee Mah, James Teo, Rolf H Jäger, David Werring, Parashkev Nachev, Sebastien Ourselin, M Jorge Cardoso. [PDF]\nMS-DINO: Efficient Distributed Training of Vision Transformer Foundation Model in Medical Domain through Masked Sampling. [5th Jan.,, 2023]. Sangjoon Park, Ik-Jae Lee, Jun Won Kim, Jong Chul Ye. [PDF]\nCooperation Learning Enhanced Colonic Polyp Segmentation Based on Transformer-CNN Fusion. [17th Jan.,, 2023]. CYuanyuan Wang, Zhaohong Deng, Qiongdan Lou, Shudong Hu, Kup-sze Choi, Shitong Wang. [PDF]\nViT-AE++: Improving Vision Transformer Autoencoder for Self-supervised Medical Image Representations. [18th Jan.,, 2023]. Chinmay Prabhakar, Hongwei Bran Li, Jiancheng Yang, Suprosana Shit, Benedikt Wiestler, Bjoern Menze. [PDF]\nKPMP virtual spatial transcriptomics atlas: DeepSpot-M predicted spatial gene expression (19,338 genes) for 1,534 H&E kidney biopsy slides from 476 KPMP participants. [19th Nov., 2026]. Kalin Nonchev, Y. Jang, S. Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, M. B. Moor. [Dataset][PDF]\nKPMP Xenium virtual spatial transcriptomics: DeepSpot-M predicted spatial gene expression (19,338 genes) for ~1.64M cells in 49 H&E sections of KPMP Xenium kidney biopsies. [19th Nov., 2026]. Kalin Nonchev, Y. Jang, S. Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, M. B. Moor. [Dataset][PDF]",
       "items": [
         {
           "node_type": "item",
@@ -1673,13 +1697,95 @@
             "topics": []
           },
           "first_seen": "2026-08-28T21:41:25.701Z"
+        },
+        {
+          "node_type": "item",
+          "title": "DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology. [22nd June, 2026]. Kalin Nonchev, Sebastian Dawo, Karina Silina, Viktor Hendrik Koelzer, Gunnar Raetsch. [PDF",
+          "description": "ratschlab/DeepSpotM",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Multimodal foundation model predicting transcriptome-wide virtual spatial transcriptomics from histology.",
+            "homepage": "https://doi.org/10.64898/2026.06.19.26356060 ",
+            "id": 1268116731,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-23T19:35:44Z",
+            "open_issues": 3,
+            "owner": "ratschlab",
+            "repo": "DeepSpotM",
+            "stars": 67,
+            "topics": [
+              "bioinformatics",
+              "cancer",
+              "computational-pathology",
+              "deep-learning",
+              "digital-pathology",
+              "foundation-model",
+              "gene-expression",
+              "he-staining",
+              "histology",
+              "hugging-face",
+              "medical-imaging",
+              "multimodal",
+              "oncology",
+              "pytorch",
+              "spatial-transcriptomics",
+              "transcriptomics",
+              "virtual-spatial-transcriptomics",
+              "whole-slide-imaging"
+            ]
+          },
+          "first_seen": "2026-11-26T20:52:29.855Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs. [19th Nov., 2026]. Kalin Nonchev, Y. Jang, S. Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, M. B. Moor. [PDF",
+          "description": "ratschlab/projects2026-kidney-kpmp-analysis",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Analysis code for \"Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs\": DeepSpot-M predicts 19,338 genes from H&E whole-slide images of 1,534 KPMP kidney biopsies, validated with Visium, Xenium and rat kidney injury data.",
+            "homepage": "https://huggingface.co/datasets/ratschlab/KPMP_virtual_spatial_transcriptomics_atlas",
+            "id": 1448166126,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-20T05:30:06Z",
+            "open_issues": 0,
+            "owner": "ratschlab",
+            "repo": "projects2026-kidney-kpmp-analysis",
+            "stars": 1,
+            "topics": [
+              "acute-kidney-injury",
+              "bioinformatics",
+              "chronic-kidney-disease",
+              "computational-pathology",
+              "deep-learning",
+              "deepspot-m",
+              "digital-pathology",
+              "foundation-models",
+              "gene-expression",
+              "h-and-e",
+              "histopathology",
+              "kidney",
+              "kidney-biopsy",
+              "kpmp",
+              "nephrology",
+              "spatial-transcriptomics",
+              "virtual-spatial-transcriptomics",
+              "visium",
+              "whole-slide-images",
+              "xenium"
+            ]
+          },
+          "first_seen": "2026-11-26T20:52:29.855Z"
         }
       ],
       "title": "Others"
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T20:59:22.499Z",
+    "last_updated": "2026-11-26T20:52:29.855Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources on applications of Transformers in Medical Imaging.",
@@ -1687,8 +1793,8 @@
       "id": 434747216,
       "language": null,
       "license": null,
-      "last_commit": "2026-06-21T11:56:54Z",
-      "open_issues": 3,
+      "last_commit": "2026-11-26T00:28:06Z",
+      "open_issues": 0,
       "owner": "fahadshamshad",
       "repo": "awesome-transformers-in-medical-imaging",
       "stars": 1299,
@@ -1712,7 +1818,7 @@
         "vision-transformers"
       ]
     },
-    "original_repository_sha": "d7768e4860d121cbbb5c19bc81ec83d79cc893e0",
+    "original_repository_sha": "cb64865d15b7c897ed2503797fc31335bd47390c",
     "enhanced_repository": "enhansome/enhansome-transformers-in-medical-imaging",
     "enhanced_repository_description": null,
     "title": "Awesome This repository complements our survey paper Transformers in Medical Imaging: A Survey, published in Medical Image Analysis. with stars"

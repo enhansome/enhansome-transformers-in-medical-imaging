@@ -1,6 +1,6 @@
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity) ⭐ 118 | 🐛 3 | 🌐 CSS | 📅 2022-03-21
 [![PR's Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](http://makeapullrequest.com)
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 542,765 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,348 | 🐛 103 | 📅 2026-09-02
 
 # Awesome This repository complements our survey paper Transformers in Medical Imaging: A Survey, published in Medical Image Analysis. with stars
 
@@ -74,7 +74,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation.** \[8th Feb., 2021].<br>
 *Jieneng Chen, Yongyi Lu, Qihang Yu, Xiangde Luo, Ehsan Adeli, Yan Wang, Le Lu, Alan L. Yuille, Yuyin Zhou.*<br>
-\[[PDF](https://arxiv.org/abs/2102.04306)] \[[Github](https://github.com/Beckschen/TransUNet) ⭐ 3,251 | 🐛 138 | 🌐 Python | 📅 2026-02-25]
+\[[PDF](https://arxiv.org/abs/2102.04306)] \[[Github](https://github.com/Beckschen/TransUNet) ⭐ 3,251 | 🐛 139 | 🌐 Python | 📅 2026-02-25]
 
 **TransFuse: Fusing Transformers and CNNs for Medical Image Segmentation.** \[16th Feb., 2021] \[⚡MICCAI, 2021].<br>
 *Yundong Zhang, Huiye Liu, Qiang Hu.*<br>
@@ -182,7 +182,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer.** \[9th, Sep.,].<br>
 *Haonan Wang, Peng Cao, Jiaqi Wang, Osmar R.Zaiane.*<br>
-\[[PDF](https://arxiv.org/abs/2109.04335)] \[[Github](https://github.com/mcgregorwwww/uctransnet) ⭐ 437 | 🐛 0 | 🌐 Python | 📅 2024-05-19]
+\[[PDF](https://arxiv.org/abs/2109.04335)] \[[Github](https://github.com/mcgregorwwww/uctransnet) ⭐ 438 | 🐛 0 | 🌐 Python | 📅 2024-05-19]
 
 **MISSFormer: An Effective Medical Image Segmentation Transformer.** \[15th, Sep. 2021].<br>
 *Xiaohong Huang, Zhifang Deng, Dandan Li, Xueguang Yuan.*<br>
@@ -777,6 +777,17 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 *Edward Vendrow, Ethan Schonfeld.*<br>
 \[[PDF](https://arxiv.org/abs/2205.02841)]
 
+**Bootstrapping Large Language Models for Radiology Report Generation.** \[24th Mar., 2024].\[AAAI, 2024]<br>
+*Chang Liu, Yuanhe Tian, Weidong Chen, Yan Song, Yongdong Zhang.*<br>
+\[[PDF](https://ojs.aaai.org/index.php/AAAI/article/view/29826)] \[[Github](https://github.com/synlp/R2-LLM) ⭐ 68 | 🐛 9 | 🌐 Python | 📅 2024-04-23]
+
+**S2D-Align: Shallow-to-Deep Auxiliary Learning for Anatomically-Grounded Radiology Report Generation.** \[14th Nov., 2025].\[AAAI, 2026]<br>
+*Jiechao Gao, Chang Liu, Yuangang Li.*<br>
+\[[PDF](https://arxiv.org/abs/2511.11066)]
+
+**Anchoring LLM-based Chest X-ray Report Generation via Diffusion Language Planning.** \[NeurIPS, 2026]<br>
+*Jiechao Gao, Chang Liu, Yuandong Pan, Ying Liu, Michael Lepech.*<br>
+
 # Others
 
 **Multimodal Co-Attention Transformer for Survival Prediction in Gigapixel Whole Slide Images.** \[22nd Sep., 2021]. \[⚡ICCV, 2021]<br>
@@ -871,6 +882,22 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 *Chinmay Prabhakar, Hongwei Bran Li, Jiancheng Yang, Suprosana Shit, Benedikt Wiestler, Bjoern Menze.*<br>
 \[[PDF](https://arxiv.org/abs/2301.07382)]
 
+**DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.** \[22nd June, 2026].<br>
+*Kalin Nonchev, Sebastian Dawo, Karina Silina, Viktor Hendrik Koelzer, Gunnar Raetsch.*<br>
+\[[PDF](https://doi.org/10.64898/2026.06.19.26356060)]\[[Github](https://github.com/ratschlab/DeepSpotM) ⭐ 67 | 🐛 3 | 🌐 Python | 📅 2026-11-23]
+
+**Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs.** \[19th Nov., 2026].<br>
+*Kalin Nonchev, Y. Jang, S. Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, M. B. Moor.*<br>
+\[[PDF](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)]\[[Github](https://github.com/ratschlab/projects2026-kidney-kpmp-analysis) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-20]
+
+**KPMP virtual spatial transcriptomics atlas: DeepSpot-M predicted spatial gene expression (19,338 genes) for 1,534 H\&E kidney biopsy slides from 476 KPMP participants.** \[19th Nov., 2026].<br>
+*Kalin Nonchev, Y. Jang, S. Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, M. B. Moor.*<br>
+\[[Dataset](https://huggingface.co/datasets/ratschlab/KPMP_virtual_spatial_transcriptomics_atlas)]\[[PDF](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)]
+
+**KPMP Xenium virtual spatial transcriptomics: DeepSpot-M predicted spatial gene expression (19,338 genes) for \~1.64M cells in 49 H\&E sections of KPMP Xenium kidney biopsies.** \[19th Nov., 2026].<br>
+*Kalin Nonchev, Y. Jang, S. Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, M. B. Moor.*<br>
+\[[Dataset](https://huggingface.co/datasets/ratschlab/KPMP_Xenium_virtual_spatial_transcriptomics)]\[[PDF](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)]
+
 # Citation
 
 If you find the listing and survey useful for your work, please cite the paper:
@@ -888,4 +915,4 @@ If you find the listing and survey useful for your work, please cite the paper:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
