@@ -1,6 +1,6 @@
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity) ⭐ 118 | 🐛 3 | 🌐 CSS | 📅 2022-03-21
 [![PR's Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](http://makeapullrequest.com)
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,348 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,901 | 🐛 103 | 📅 2026-09-02
 
 # Awesome This repository complements our survey paper Transformers in Medical Imaging: A Survey, published in Medical Image Analysis. with stars
 
@@ -126,7 +126,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **Medical Image Segmentation Using Squeeze-and-Expansion Transformers.** \[20th May, 2021] \[⚡IJCAI, 2021].<br>
 *Shaohua Li, Xiuchao Sui, Xiangde Luo, Xinxing Xu, Yong Liu, Rick Goh.*<br>
-\[[PDF](https://arxiv.org/abs/2105.09511)] \[[Github](https://github.com/askerlee/segtran) ⭐ 227 | 🐛 10 | 🌐 Python | 📅 2022-06-15]
+\[[PDF](https://arxiv.org/abs/2105.09511)] \[[Github](https://github.com/askerlee/segtran) ⭐ 226 | 🐛 10 | 🌐 Python | 📅 2022-06-15]
 
 **A Multi-Branch Hybrid Transformer Network for Corneal Endothelial Cell Segmentation.** \[21st May, 2021] \[⚡MICCAI, 2021].<br>
 *Yinglin Zhang, Risa Higashita, Huazhu Fu, Yanwu Xu, Yang Zhang, Haofeng Liu, Jian Zhang, Jiang Liu.*<br>
@@ -146,7 +146,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **UTNet: A Hybrid Transformer Architecture for Medical Image Segmentation.** \[2nd July, 2021] \[⚡MICCAI, 2021].<br>
 *Yunhe Gao, Mu Zhou, Dimitris Metaxas.*<br>
-\[[PDF](https://arxiv.org/abs/2107.04805)] \[[Github](https://github.com/askerlee/segtran) ⭐ 227 | 🐛 10 | 🌐 Python | 📅 2022-06-15]
+\[[PDF](https://arxiv.org/abs/2107.04805)] \[[Github](https://github.com/askerlee/segtran) ⭐ 226 | 🐛 10 | 🌐 Python | 📅 2022-06-15]
 
 **Few-Shot Domain Adaptation with Polymorphic Transformers.** \[10th July, 2021] \[⚡MICCAI, 2021].<br>
 *Shaohua Li, Xiuchao Sui, Jie Fu, Huazhu Fu, Xiangde Luo, Yangqin Feng, Xinxing Xu, Yong Liu, Daniel Ting, Rick Siow Mong Goh.*<br>
@@ -250,7 +250,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **Semi-Supervised Medical Image Segmentation via Cross Teaching between CNN and Transformer.** \[9th Dec., 2021].<br>
 *Xiangde Luo, Minhao Hu, Tao Song, Guotai Wang, Shaoting Zhang.*<br>
-\[[PDF](https://arxiv.org/abs/2112.04894v1)] \[[Github](https://github.com/HiLab-git/SSL4MIS) ⭐ 2,710 | 🐛 36 | 🌐 Python | 📅 2025-06-07]
+\[[PDF](https://arxiv.org/abs/2112.04894v1)] \[[Github](https://github.com/HiLab-git/SSL4MIS) ⭐ 2,711 | 🐛 36 | 🌐 Python | 📅 2025-06-07]
 
 **D-Former: A U-shaped Dilated Transformer for 3D Medical Image Segmentation.** \[3rd Jan., 2022].<br>
 *Yixuan Wu, Kuanlun Liao, Jintai Chen, Jinhong Wang, Danny Z. Chen, Honghao Gao, Jian Wu.*<br>
@@ -625,7 +625,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **ViT-V-Net: Vision Transformer for Unsupervised Volumetric Medical Image Registration.** \[13th April, 2021] \[👍MIDL Short Paper, 2021].<br>
 *Junyu Chen, Yufan He, Eric C. Frey, Ye Li, Yong Du.*<br>
-\[[PDF](https://arxiv.org/abs/2104.06468)] \[[Github](https://github.com/junyuchen245/ViT-V-Net_for_3D_Image_Registration_Pytorch) ⭐ 348 | 🐛 2 | 🌐 Python | 📅 2022-11-06]
+\[[PDF](https://arxiv.org/abs/2104.06468)] \[[Github](https://github.com/junyuchen245/ViT-V-Net_for_3D_Image_Registration_Pytorch) ⭐ 347 | 🐛 2 | 🌐 Python | 📅 2022-11-06]
 
 **Attention for Image Registration (AiR): an unsupervised Transformer approach.** \[5th May, 2021].<br>
 *Zihao Wang, Hervé Delingette.*<br>
@@ -637,7 +637,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **TransMorph: Transformer for unsupervised medical image registration.** \[19th Nov., 2021].<br>
 *Junyu Chen, Yong Du, Yufan He, William P. Segars, Ye Li, Eric C. Frey.*<br>
-\[[PDF](https://arxiv.org/abs/2111.10480)] \[[Github](https://github.com/junyuchen245/TransMorph_Transformer_for_Medical_Image_Registration) ⭐ 642 | 🐛 7 | 🌐 Python | 📅 2025-05-22]
+\[[PDF](https://arxiv.org/abs/2111.10480)] \[[Github](https://github.com/junyuchen245/TransMorph_Transformer_for_Medical_Image_Registration) ⭐ 641 | 🐛 7 | 🌐 Python | 📅 2025-05-22]
 
 **A Transformer-based Network for Deformable Medical Image Registration.** \[24th Feb., 2022].<br>
 *Yibo Wang, Wen Qian, Xuming Zhang.*<br>
@@ -884,7 +884,7 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 
 **DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.** \[22nd June, 2026].<br>
 *Kalin Nonchev, Sebastian Dawo, Karina Silina, Viktor Hendrik Koelzer, Gunnar Raetsch.*<br>
-\[[PDF](https://doi.org/10.64898/2026.06.19.26356060)]\[[Github](https://github.com/ratschlab/DeepSpotM) ⭐ 67 | 🐛 3 | 🌐 Python | 📅 2026-11-23]
+\[[PDF](https://doi.org/10.64898/2026.06.19.26356060)]\[[Github](https://github.com/ratschlab/DeepSpotM) ⭐ 67 | 🐛 4 | 🌐 Python | 📅 2026-11-23]
 
 **Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs.** \[19th Nov., 2026].<br>
 *Kalin Nonchev, Y. Jang, S. Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, M. B. Moor.*<br>
@@ -915,4 +915,4 @@ If you find the listing and survey useful for your work, please cite the paper:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
