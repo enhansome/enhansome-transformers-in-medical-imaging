@@ -356,7 +356,7 @@
             "open_issues": 0,
             "owner": "McGregorWwww",
             "repo": "UCTransNet",
-            "stars": 438,
+            "stars": 439,
             "topics": [
               "deep-learning",
               "pytorch",
@@ -578,7 +578,7 @@
             "open_issues": 36,
             "owner": "HiLab-git",
             "repo": "SSL4MIS",
-            "stars": 2712,
+            "stars": 2713,
             "topics": [
               "semi-supervised-learning"
             ]
@@ -1289,7 +1289,7 @@
             "open_issues": 6,
             "owner": "icon-lab",
             "repo": "ResViT",
-            "stars": 186,
+            "stars": 187,
             "topics": [
               "attention",
               "deep-learning",
@@ -1785,7 +1785,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:54:53.058Z",
+    "last_updated": "2026-12-02T10:01:42.652Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources on applications of Transformers in Medical Imaging.",
